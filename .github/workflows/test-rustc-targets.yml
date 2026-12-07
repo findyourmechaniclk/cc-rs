@@ -16,6 +16,7 @@ jobs:
   rustc_target_test:
     if: github.repository_owner == 'rust-lang'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write # Required to add issue comment
     steps:
